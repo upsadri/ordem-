@@ -1,0 +1,62 @@
+/******************************************************************************
+
+Welcome to GDB Online.
+  GDB online is an online compiler and debugger tool for C, C++, Python, PHP, Ruby, 
+  C#, OCaml, VB, Perl, Swift, Prolog, Javascript, Pascal, COBOL, HTML, CSS, JS
+  Code, Compile, Run and Debug online from anywhere in world.
+
+*******************************************************************************/
+#include <stdio.h>
+void insertionSort (int arr[], int tam){
+    for (int i = 1; i< tam; i++){
+        int pedidoAtual = arr[i];
+        int j = i-1;
+        while(ju >0 && arr[j]> pedidoAtual){
+            arr[j + 1]= arr [j];
+            j = j -1;
+        }
+        arr[j + 1] = pedidoAtual;
+    }
+}
+int buscaBinaria(int arr[], int tam, int alvo){
+    int inicioPedido = 0;
+    int finalPedido = tam - 1;
+    while (inicioPedido < finalPedido){
+        int meioPedido = (inicioPedido + finalPedido)/2;
+        if(arr[meioPedido]= alvo){
+            return meioPedido;
+        }
+        if(arr[meioPedido]< alvo){
+            inicioPedido = meioPedido +1;
+        } else{
+            finalPedido = meioPedido -1
+        }
+    }
+    return -1;
+}
+int main() {
+    int pedidos[8] = { 47, 12, 83, 5, 29, 61, 74, 38);
+    int tam = 8;
+    int alvo;
+    int contador = 0;
+    int pos;
+    ///layout do pedido
+    printf("=== Byte Burger - Sistema de pedidos ===");
+    //receber pedidos
+    printf("Pedidos recebidos ->");
+    for(i = 0; i < tam; i++) {
+        printf("%3d", pedidos[i]);
+    }
+    printf("Pedido a buscar (0 = Sair);");
+    scanf("%d", &alvo);
+    while (alvo ! 0){
+        contador = contador +1
+        pos = buscaBinaria(pedidos, tam, alvo);
+        if(pos ! -1){
+            printf("Pedido %d encontrado na posicao %d", alvo, pos);
+        } else{
+            printf("Pedido nao esta na fila", alvo);
+        }
+        return 0;
+    }
+}
